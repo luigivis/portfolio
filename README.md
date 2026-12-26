@@ -8,9 +8,16 @@ Deployed to GitHub Pages from `main`; pushing publishes it live.
 | File | Purpose |
 |---|---|
 | `index.html` | The whole site. Inline CSS + JS, ES/EN i18n, JSON-LD. |
-| `og.html` | Source template for the social preview image. |
+| `og.html` | Source template for the social preview image. Loads the map from `index.html`, so serve both. |
 | `og.png` | 1200×630 social card (WhatsApp / X / LinkedIn). |
 | `CNAME` | Custom domain. |
+
+## The hero map
+
+Vanilla JS in `index.html`. It checks whether one person could make two logins given the time between them
+(900 km/h airliner cruise). Azimuthal equidistant projection centred on the first login, so distances from
+the centre are true and the reachable area is a plain circle. Coastlines are Natural Earth 1:50m (public
+domain), simplified and delta-encoded in 0.1° steps in `LAND`. Add cities in `CITIES`.
 
 ## Regenerating og.png
 
